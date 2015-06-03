@@ -1,2 +1,1 @@
-test
-test2
+### JavaScriptの読み込み方法
