@@ -3,7 +3,9 @@ JavaScriptの備忘録
 - 開発環境
  - [下準備](下準備)
  - [ビルド方法](開発環境)
-
+- 仕様
+ - [JavaScript](JavaScript)
+ - [HTML5/HTML](HTML5/HTML)
 
 ----------
 
