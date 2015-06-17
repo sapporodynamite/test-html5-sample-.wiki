@@ -1,7 +1,7 @@
 - Web API インターフェイス
  - GlobalEventHandlers
-   - [window.onload](#window.onload)
-
+   - [window.onload](#window.onload) 
+    - [window.load](#window.load)
 
 - ドキュメント  
 
@@ -11,7 +11,11 @@
     window.onload = funcRef;
     funcRef : load イベント発生時に呼び出す関数への参照または関数式
 
+### window.load
 
+    構文
+    window.onload = funcRef;
+    funcRef : load イベント発生時に呼び出す関数への参照または関数式
 
 プロジェクト・タイトル
 ======================
