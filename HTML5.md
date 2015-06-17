@@ -1,7 +1,7 @@
 - Web API インターフェイス
  - GlobalEventHandlers
-   - [window.onload](#window.onload) 
-    - [window.load](#window.load)
+   - [window.onload](#windowonload) 
+    - [window.load](#windowload)
 
 - ドキュメント  
 
