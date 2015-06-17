@@ -2,8 +2,16 @@
  - GlobalEventHandlers
    - [window.onload](#windowonload) 
     - [window.load](#windowload)
+ - Canvas
+   - [clearRect](#clearRect)
 
 - リファレンス 
+
+### context.clearRect(x,y,w,h)
+
+    構文
+    context.clearRect(0,0,640,480);
+    Canvas上に指定された矩形のすべてのピクセルを、透明な黒にクリアします
 
 ### window.onload
 
