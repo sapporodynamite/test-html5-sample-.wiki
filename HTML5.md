@@ -7,7 +7,7 @@
 
 - リファレンス 
 
-### context.clearRect(x,y,w,h)
+### context.clearRect
 
     構文
     context.clearRect(0,0,640,480);
