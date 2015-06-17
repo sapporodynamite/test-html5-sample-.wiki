@@ -3,7 +3,7 @@
    - [window.onload](#windowonload) 
     - [window.load](#windowload)
  - Canvas
-   - [clearRect](#clearRect)
+   - [clearRect](#contextclearRect)
 
 - リファレンス 
 
